@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>练习题</title>
+<style>
+body{background:#f5f7fa;padding:40px;font-family:"Microsoft Yahei",sans-serif;}
+.quiz-box{max-width:600px;margin:20px auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+.question{font-size:18px;margin-bottom:15px;line-height:1.6;}
+.quiz-image-inline{height:1.6em;vertical-align:middle;margin-right:8px;}
+.options{display:flex;flex-direction:column;gap:10px;}
+.option-btn{padding:10px;border:1px solid #ddd;border-radius:6px;cursor:pointer;}
+.correct{background:#e8f9e8;border-color:#67c23a;}
+.wrong{background:#fdecec;border-color:#f56c6c;}
+.result{margin-top:10px;padding:10px;border-radius:6px;display:none;}
+.result-correct{background:#e8f9e8;color:#67c23a;}
+.result-wrong{background:#fdecec;color:#f56c6c;}
+</style>
+</head>
+<body>
+
+<div id="quiz-container">
+
+<!-- Q1 (original preserved) -->
+<div class="quiz-box">
+<div class="question">
+<img src="yield.jpg" class="quiz-image-inline">
+第1题：这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">如果有紧急车辆靠近要慢下来</button>
+<button class="option-btn" data-answer="correct">慢下来，有需要的时候准备停下</button>
+<button class="option-btn" data-answer="wrong">穿过交叉路口要观察两边</button>
+<button class="option-btn" data-answer="wrong">在交叉路口完全停下</button>
+</div>
+<div class="result"></div>
+</div>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+<img src="不能掉头.jpeg" class="quiz-image-inline">
+第2题：这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">不能左转</button>
+<button class="option-btn" data-answer="wrong">不能停下</button>
+<button class="option-btn" data-answer="correct">不能掉头</button>
+<button class="option-btn" data-answer="wrong">前方绕道而行</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+<img src="不能掉头.jpeg" class="quiz-image-inline">
+第3题：这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">不能左转</button>
+<button class="option-btn" data-answer="wrong">不能停下</button>
+<button class="option-btn" data-answer="wrong">不能掉头</button>
+<button class="option-btn" data-answer="correct">前方绕道而行</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+<img src="不能掉头.jpeg" class="quiz-image-inline">
+第4题：这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">不能左转</button>
+<button class="option-btn" data-answer="wrong">不能停下</button>
+<button class="option-btn" data-answer="wrong">不能掉头</button>
+<button class="option-btn" data-answer="correct">前方绕道而行</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
